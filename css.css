@@ -1,0 +1,540 @@
+/* ===================== RESET ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #000 0%, #000 50%, #220000 80%, #5c0000 100%);
+    color: white;
+    font-family: 'Oswald', Arial, sans-serif;
+}
+
+/* ===================== HEADER ===================== */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.95), transparent);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    z-index: 1000;
+}
+
+.logo {
+    color: #E50914;
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    flex-shrink: 0;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+}
+
+.nav a {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: #fff;
+}
+
+.user {
+    width: 38px;
+    height: 38px;
+    border-radius: 6px;
+    background: #555;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Menu hamburguer - oculto por padrão */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 5px;
+    line-height: 1;
+}
+
+/* ===================== HERO ===================== */
+.hero {
+    height: 90vh;
+    background-image: url("pânico07.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 50px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    line-height: 1.6;
+    color: #ddd;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.play {
+    background: white;
+    color: black;
+}
+
+.info {
+    background: rgba(109, 109, 110, 0.7);
+    color: white;
+}
+
+/* ===================== SEÇÕES / CATÁLOGO ===================== */
+.section {
+    padding: 30px 60px;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+}
+
+h1#series {
+    padding: 30px 60px 15px;
+    font-size: 1.8rem;
+}
+
+.espaçamentodaprimeiralinha {
+    margin-top: 70px;
+}
+
+.espaçamentodasegundalinha {
+    margin-top: 50px;
+}
+
+.catalogo-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+}
+
+.catalogo {
+    display: flex;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    gap: 20px;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.filme {
+    min-width: 200px;
+    background: #380f0f;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.filme:hover {
+    transform: scale(1.05);
+}
+
+.filme img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.filme h3 {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Setas de navegação */
+.seta {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.7);
+    color: rgb(209, 28, 28);
+    text-decoration: none;
+    font-size: 36px;
+    padding: 10px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.3s;
+    line-height: 1;
+}
+
+.esquerda {
+    left: 10px;
+}
+
+.direita {
+    right: 10px;
+}
+
+.seta:hover {
+    background: rgba(122, 113, 113, 0.4);
+}
+
+/* Catálogo grid (minha lista) */
+.catalogo01 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 0 40px;
+}
+
+/* ===================== BOTÃO VOLTAR ===================== */
+.btn-voltar {
+    position: fixed;
+    top: 85px;
+    left: 20px;
+    background: #E50914;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    z-index: 9999;
+    transition: background 0.3s;
+}
+
+.btn-voltar:hover {
+    background: #b20710;
+}
+
+/* ===================== FOOTER ===================== */
+.footer {
+    background: #000;
+    margin-top: 80px;
+    border-top: 2px solid #E50914;
+    padding-top: 40px;
+}
+
+.footer-container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 180px;
+}
+
+.footer-col h3 {
+    color: #E50914;
+    margin-bottom: 15px;
+}
+
+.footer-col p,
+.footer-col a {
+    color: #ccc;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.footer-col a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    border-top: 1px solid #222;
+    color: #999;
+    font-size: 0.9rem;
+}
+
+/* ===================== RESPONSIVIDADE ===================== */
+
+/* Tablet grande (até 1024px) */
+@media (max-width: 1024px) {
+    header {
+        padding: 0 30px;
+    }
+
+    .hero {
+        padding: 0 30px;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    h1#series {
+        padding: 30px 30px 15px;
+    }
+
+    .catalogo-container {
+        padding: 0 40px;
+    }
+
+    .section {
+        padding: 30px 30px;
+    }
+
+    .catalogo01 {
+        padding: 0 20px;
+    }
+}
+
+/* Tablet (até 768px) */
+@media (max-width: 768px) {
+    /* Header mobile */
+    header {
+        padding: 0 20px;
+        height: 65px;
+    }
+
+    .nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.97);
+        padding: 20px 0;
+        gap: 0;
+        border-top: 1px solid #E50914;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .nav a {
+        padding: 14px 25px;
+        font-size: 16px;
+        border-bottom: 1px solid #222;
+    }
+
+    .nav a:last-child {
+        border-bottom: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .user {
+        display: none;
+    }
+
+    /* Hero */
+    .hero {
+        height: 75vh;
+        padding: 0 20px;
+        align-items: flex-end;
+        padding-bottom: 40px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    /* Catálogo */
+    h1#series {
+        padding: 30px 20px 10px;
+        font-size: 1.4rem;
+    }
+
+    .catalogo-container {
+        padding: 0 40px;
+    }
+
+    .filme {
+        min-width: 150px;
+    }
+
+    .filme img {
+        height: 220px;
+    }
+
+    .seta {
+        font-size: 28px;
+        padding: 8px 10px;
+    }
+
+    /* Footer */
+    .footer-container {
+        flex-direction: column;
+        gap: 25px;
+        padding: 0 20px;
+    }
+
+    .footer-col {
+        min-width: unset;
+    }
+
+    /* Minha lista */
+    .catalogo01 {
+        gap: 12px;
+        padding: 0 15px;
+    }
+
+    .catalogo01 .filme {
+        min-width: 140px;
+        flex: 1 1 140px;
+    }
+}
+
+/* Mobile (até 480px) */
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1.6rem;
+    }
+
+    .hero {
+        height: 80vh;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 0.85rem;
+        display: -webkit-box;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    h1#series {
+        font-size: 1.2rem;
+        padding: 20px 15px 10px;
+    }
+
+    .catalogo-container {
+        padding: 0 35px;
+    }
+
+    .filme {
+        min-width: 130px;
+    }
+
+    .filme img {
+        height: 190px;
+    }
+
+    .seta {
+        font-size: 22px;
+        padding: 6px 9px;
+    }
+
+    .btn-voltar {
+        top: 75px;
+        font-size: 13px;
+        padding: 8px 14px;
+    }
+
+    .footer-container {
+        padding: 0 15px;
+    }
+
+    .catalogo01 .filme {
+        min-width: 120px;
+        flex: 1 1 120px;
+    }
+
+    .catalogo01 .filme img {
+        height: 170px;
+    }
+}
+
+/* Mobile pequeno (até 360px) */
+@media (max-width: 360px) {
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .catalogo-container {
+        padding: 0 30px;
+    }
+
+    .filme {
+        min-width: 110px;
+    }
+
+    .filme img {
+        height: 160px;
+    }
+
+    .catalogo01 .filme {
+        min-width: 100px;
+        flex: 1 1 100px;
+    }
+
+    .catalogo01 .filme img {
+        height: 150px;
+    }
+}

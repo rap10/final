@@ -1,0 +1,48 @@
+/* Catálogo grade - Minha Lista */
+.catalogo01 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 0 40px;
+}
+
+/* Responsividade do catalogo01 */
+@media (max-width: 768px) {
+    .catalogo01 {
+        gap: 14px;
+        padding: 0 20px;
+    }
+
+    .catalogo01 .filme {
+        flex: 1 1 140px;
+        min-width: 140px;
+    }
+}
+
+@media (max-width: 480px) {
+    .catalogo01 {
+        gap: 10px;
+        padding: 0 12px;
+    }
+
+    .catalogo01 .filme {
+        flex: 1 1 120px;
+        min-width: 120px;
+    }
+
+    .catalogo01 .filme img {
+        height: 170px;
+    }
+}
+
+@media (max-width: 360px) {
+    .catalogo01 .filme {
+        flex: 1 1 100px;
+        min-width: 100px;
+    }
+
+    .catalogo01 .filme img {
+        height: 150px;
+    }
+}
